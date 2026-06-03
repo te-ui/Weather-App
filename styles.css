@@ -1,0 +1,66 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0b2;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+.weatherForm {
+margin: 20px;
+}
+.cityInput {
+    padding: 10px;
+    font-size: 10px;
+    border: 2px solid hsla(0, 0%, 20%, 0.2);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+}
+button[type="submit"] {
+    padding: 10px 20px;
+    font-size: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.card {
+    background-color: linear-gradient(135deg, hsla(200, 100%, 80%, 0.8), hsla(200, 100%, 70%, 0.8));
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    font-size: 3.5rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+p {
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+.cityDisplay, .tempDisplay{
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 25px ;
+}
+.descDisplay {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: #555;
+}
+.weatherEmoji {
+    font-size: 4rem;
+    margin-top: 10px;
+}
+.errorDisplay {
+    color: red;
+    font-size: 1.5rem;
+    margin-top: 20px;
+}   
