@@ -34,12 +34,12 @@ async function getWeatherData(city) {
 }
 
 function displayWeatherInfo(data) {
-    const { name: city, main: { temp, humidity }, weather: [{ description, id }] } = data;
+    const { name: city,sys:{ country }, main: { temp, humidity }, weather: [{ description, id }] } = data;
 
     
     card.style.display = "flex";
 
-    cityName.textContent = city;
+    cityName.textContent = `${city}, ${country}`;
     tempDisplay.textContent = `${(temp - 273.15).toFixed(1)}°C`;
     humidityDisplay.textContent = `Humidity: ${humidity}%`;
     descDisplay.textContent = description;
